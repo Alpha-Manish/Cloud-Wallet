@@ -1,0 +1,175 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: >
+  CloudWallet Expense & Cloud-Cost Management Backend (cloudwallet-api).
+  API Gateway HTTP API + Cognito JWT Authorizer + VPC Lambda + RDS PostgreSQL.
+
+Parameters:
+  EnvironmentName:
+    Type: String
+    Default: dev
+    AllowedValues: [dev, staging, prod]
+  VpcId:
+    Type: AWS::EC2::VPC::Id
+    Description: VPC ID where the private RDS PostgreSQL instance resides
+  PrivateSubnetIds:
+    Type: List<AWS::EC2::Subnet::Id>
+    Description: Private subnets with route to RDS (and Secrets Manager/NAT if needed)
+  RdsSecurityGroupId:
+    Type: AWS::EC2::SecurityGroup::Id
+    Description: Security group attached to the Amazon RDS PostgreSQL instance
+  DbHost:
+    Type: String
+    Description: RDS PostgreSQL endpoint hostname
+  DbName:
+    Type: String
+    Default: cloudwallet
+  DbUser:
+    Type: String
+    Default: cloudwallet_app
+  DbPasswordSecretArn:
+    Type: String
+    Description: ARN of Secrets Manager secret or SSM SecureString parameter containing DB password
+  CognitoUserPoolId:
+    Type: String
+    Description: Amazon Cognito User Pool ID
+  CognitoAppClientId:
+    Type: String
+    Description: Amazon Cognito App Client ID
+  CorsAllowOrigin:
+    Type: String
+    Default: https://your-frontend-domain.example.com
+
+Globals:
+  Function:
+    Runtime: nodejs20.x
+    Timeout: 15
+    MemorySize: 256
+
+Resources:
+  LambdaSecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: Security group for cloudwallet-api Lambda inside VPC
+      VpcId: !Ref VpcId
+      SecurityGroupEgress:
+        - IpProtocol: tcp
+          FromPort: 5432
+          ToPort: 5432
+          DestinationSecurityGroupId: !Ref RdsSecurityGroupId
+          Description: Allow PostgreSQL TLS traffic to RDS security group
+
+  RdsIngressFromLambda:
+    Type: AWS::EC2::SecurityGroupIngress
+    Properties:
+      GroupId: !Ref RdsSecurityGroupId
+      IpProtocol: tcp
+      FromPort: 5432
+      ToPort: 5432
+      SourceSecurityGroupId: !Ref LambdaSecurityGroup
+      Description: Allow PostgreSQL port 5432 from cloudwallet-api Lambda
+
+  CloudWalletHttpApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      StageName: $default
+      CorsConfiguration:
+        AllowOrigins:
+          - !Ref CorsAllowOrigin
+        AllowHeaders:
+          - Content-Type
+          - Authorization
+          - Idempotency-Key
+          - X-Company-Id
+        AllowMethods:
+          - GET
+          - POST
+          - PUT
+          - PATCH
+          - DELETE
+          - OPTIONS
+      Auth:
+        DefaultAuthorizer: CognitoJwtAuthorizer
+        Authorizers:
+          CognitoJwtAuthorizer:
+            IdentitySource: $request.header.Authorization
+            JwtConfiguration:
+              issuer: !Sub https://cognito-idp.${AWS::Region}.amazonaws.com/${CognitoUserPoolId}
+              audience:
+                - !Ref CognitoAppClientId
+
+  CloudWalletApiFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: cloudwallet-api
+      CodeUri: .
+      Handler: src/handler.handler
+      ReservedConcurrentExecutions: 10
+      VpcConfig:
+        SecurityGroupIds:
+          - !Ref LambdaSecurityGroup
+        SubnetIds: !Ref PrivateSubnetIds
+      Environment:
+        Variables:
+          NODE_ENV: production
+          DB_MODE: postgres
+          AUTH_MODE: cognito
+          PGHOST: !Ref DbHost
+          PGPORT: '5432'
+          PGDATABASE: !Ref DbName
+          PGUSER: !Ref DbUser
+          PGPASSWORD: !Sub '{{resolve:secretsmanager:${DbPasswordSecretArn}:SecretString:password}}'
+          PGSSLMODE: verify-full
+          RDS_CA_BUNDLE_PATH: /var/task/certs/global-bundle.pem
+          PG_POOL_MAX: '3'
+          COGNITO_REGION: !Ref AWS::Region
+          COGNITO_USER_POOL_ID: !Ref CognitoUserPoolId
+          COGNITO_APP_CLIENT_ID: !Ref CognitoAppClientId
+          CORS_ORIGIN: !Ref CorsAllowOrigin
+      Events:
+        ApiProxy:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref CloudWalletHttpApi
+            Path: /api/{proxy+}
+            Method: ANY
+        HealthCheck:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref CloudWalletHttpApi
+            Path: /api/health
+            Method: GET
+            Auth:
+              Authorizer: NONE
+
+  MigrationRunnerFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: cloudwallet-migration-runner
+      CodeUri: .
+      Handler: src/migrateLambda.handler
+      Timeout: 60
+      ReservedConcurrentExecutions: 1
+      VpcConfig:
+        SecurityGroupIds:
+          - !Ref LambdaSecurityGroup
+        SubnetIds: !Ref PrivateSubnetIds
+      Environment:
+        Variables:
+          NODE_ENV: production
+          DB_MODE: postgres
+          PGHOST: !Ref DbHost
+          PGPORT: '5432'
+          PGDATABASE: !Ref DbName
+          PGUSER: !Ref DbUser
+          PGPASSWORD: !Sub '{{resolve:secretsmanager:${DbPasswordSecretArn}:SecretString:password}}'
+          PGSSLMODE: verify-full
+          RDS_CA_BUNDLE_PATH: /var/task/certs/global-bundle.pem
+
+Outputs:
+  HttpApiUrl:
+    Description: Invoke URL for API Gateway HTTP API
+    Value: !Sub https://${CloudWalletHttpApi}.execute-api.${AWS::Region}.amazonaws.com
+  LambdaFunctionName:
+    Description: Name of the deployed API Lambda function
+    Value: !Ref CloudWalletApiFunction

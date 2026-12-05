@@ -1,0 +1,762 @@
+{
+  "source": "Local synthetic billing",
+  "currency": "USD",
+  "rows": [
+    {
+      "date": "2026-11-01",
+      "department": "Engineering",
+      "service": "Compute",
+      "cost_usd": 2.13764
+    },
+    {
+      "date": "2026-11-01",
+      "department": "Engineering",
+      "service": "Storage",
+      "cost_usd": 0.090844
+    },
+    {
+      "date": "2026-11-01",
+      "department": "Engineering",
+      "service": "Queries",
+      "cost_usd": 0.7655
+    },
+    {
+      "date": "2026-11-01",
+      "department": "Analytics",
+      "service": "Compute",
+      "cost_usd": 2.596625
+    },
+    {
+      "date": "2026-11-01",
+      "department": "Analytics",
+      "service": "Storage",
+      "cost_usd": 0.063946
+    },
+    {
+      "date": "2026-11-01",
+      "department": "Analytics",
+      "service": "Queries",
+      "cost_usd": 0.809
+    },
+    {
+      "date": "2026-11-01",
+      "department": "Marketing",
+      "service": "Compute",
+      "cost_usd": 2.879165
+    },
+    {
+      "date": "2026-11-01",
+      "department": "Marketing",
+      "service": "Storage",
+      "cost_usd": 0.067755
+    },
+    {
+      "date": "2026-11-01",
+      "department": "Marketing",
+      "service": "Queries",
+      "cost_usd": 0.951
+    },
+    {
+      "date": "2026-11-02",
+      "department": "Engineering",
+      "service": "Compute",
+      "cost_usd": 2.36077
+    },
+    {
+      "date": "2026-11-02",
+      "department": "Engineering",
+      "service": "Storage",
+      "cost_usd": 0.075229
+    },
+    {
+      "date": "2026-11-02",
+      "department": "Engineering",
+      "service": "Queries",
+      "cost_usd": 0.898
+    },
+    {
+      "date": "2026-11-02",
+      "department": "Analytics",
+      "service": "Compute",
+      "cost_usd": 2.10454
+    },
+    {
+      "date": "2026-11-02",
+      "department": "Analytics",
+      "service": "Storage",
+      "cost_usd": 0.086803
+    },
+    {
+      "date": "2026-11-02",
+      "department": "Analytics",
+      "service": "Queries",
+      "cost_usd": 0.752
+    },
+    {
+      "date": "2026-11-02",
+      "department": "Marketing",
+      "service": "Compute",
+      "cost_usd": 2.144815
+    },
+    {
+      "date": "2026-11-02",
+      "department": "Marketing",
+      "service": "Storage",
+      "cost_usd": 0.061946
+    },
+    {
+      "date": "2026-11-02",
+      "department": "Marketing",
+      "service": "Queries",
+      "cost_usd": 0.816
+    },
+    {
+      "date": "2026-11-03",
+      "department": "Engineering",
+      "service": "Compute",
+      "cost_usd": 2.311355
+    },
+    {
+      "date": "2026-11-03",
+      "department": "Engineering",
+      "service": "Storage",
+      "cost_usd": 0.088997
+    },
+    {
+      "date": "2026-11-03",
+      "department": "Engineering",
+      "service": "Queries",
+      "cost_usd": 0.8565
+    },
+    {
+      "date": "2026-11-03",
+      "department": "Analytics",
+      "service": "Compute",
+      "cost_usd": 2.02918
+    },
+    {
+      "date": "2026-11-03",
+      "department": "Analytics",
+      "service": "Storage",
+      "cost_usd": 0.069256
+    },
+    {
+      "date": "2026-11-03",
+      "department": "Analytics",
+      "service": "Queries",
+      "cost_usd": 1.077
+    },
+    {
+      "date": "2026-11-03",
+      "department": "Marketing",
+      "service": "Compute",
+      "cost_usd": 1.980565
+    },
+    {
+      "date": "2026-11-03",
+      "department": "Marketing",
+      "service": "Storage",
+      "cost_usd": 0.080352
+    },
+    {
+      "date": "2026-11-03",
+      "department": "Marketing",
+      "service": "Queries",
+      "cost_usd": 0.856
+    },
+    {
+      "date": "2026-11-04",
+      "department": "Engineering",
+      "service": "Compute",
+      "cost_usd": 2.55441
+    },
+    {
+      "date": "2026-11-04",
+      "department": "Engineering",
+      "service": "Storage",
+      "cost_usd": 0.071712
+    },
+    {
+      "date": "2026-11-04",
+      "department": "Engineering",
+      "service": "Queries",
+      "cost_usd": 0.969
+    },
+    {
+      "date": "2026-11-04",
+      "department": "Analytics",
+      "service": "Compute",
+      "cost_usd": 2.397675
+    },
+    {
+      "date": "2026-11-04",
+      "department": "Analytics",
+      "service": "Storage",
+      "cost_usd": 0.081258
+    },
+    {
+      "date": "2026-11-04",
+      "department": "Analytics",
+      "service": "Queries",
+      "cost_usd": 1.0445
+    },
+    {
+      "date": "2026-11-04",
+      "department": "Marketing",
+      "service": "Compute",
+      "cost_usd": 2.478275
+    },
+    {
+      "date": "2026-11-04",
+      "department": "Marketing",
+      "service": "Storage",
+      "cost_usd": 0.065692
+    },
+    {
+      "date": "2026-11-04",
+      "department": "Marketing",
+      "service": "Queries",
+      "cost_usd": 0.743
+    },
+    {
+      "date": "2026-11-05",
+      "department": "Engineering",
+      "service": "Compute",
+      "cost_usd": 2.82821
+    },
+    {
+      "date": "2026-11-05",
+      "department": "Engineering",
+      "service": "Storage",
+      "cost_usd": 0.076319
+    },
+    {
+      "date": "2026-11-05",
+      "department": "Engineering",
+      "service": "Queries",
+      "cost_usd": 0.79
+    },
+    {
+      "date": "2026-11-05",
+      "department": "Analytics",
+      "service": "Compute",
+      "cost_usd": 2.828205
+    },
+    {
+      "date": "2026-11-05",
+      "department": "Analytics",
+      "service": "Storage",
+      "cost_usd": 0.079088
+    },
+    {
+      "date": "2026-11-05",
+      "department": "Analytics",
+      "service": "Queries",
+      "cost_usd": 0.9825
+    },
+    {
+      "date": "2026-11-05",
+      "department": "Marketing",
+      "service": "Compute",
+      "cost_usd": 2.76572
+    },
+    {
+      "date": "2026-11-05",
+      "department": "Marketing",
+      "service": "Storage",
+      "cost_usd": 0.070093
+    },
+    {
+      "date": "2026-11-05",
+      "department": "Marketing",
+      "service": "Queries",
+      "cost_usd": 0.8485
+    },
+    {
+      "date": "2026-11-06",
+      "department": "Engineering",
+      "service": "Compute",
+      "cost_usd": 2.762955
+    },
+    {
+      "date": "2026-11-06",
+      "department": "Engineering",
+      "service": "Storage",
+      "cost_usd": 0.065473
+    },
+    {
+      "date": "2026-11-06",
+      "department": "Engineering",
+      "service": "Queries",
+      "cost_usd": 0.995
+    },
+    {
+      "date": "2026-11-06",
+      "department": "Analytics",
+      "service": "Compute",
+      "cost_usd": 2.01371
+    },
+    {
+      "date": "2026-11-06",
+      "department": "Analytics",
+      "service": "Storage",
+      "cost_usd": 0.082499
+    },
+    {
+      "date": "2026-11-06",
+      "department": "Analytics",
+      "service": "Queries",
+      "cost_usd": 0.973
+    },
+    {
+      "date": "2026-11-06",
+      "department": "Marketing",
+      "service": "Compute",
+      "cost_usd": 2.832
+    },
+    {
+      "date": "2026-11-06",
+      "department": "Marketing",
+      "service": "Storage",
+      "cost_usd": 0.0872
+    },
+    {
+      "date": "2026-11-06",
+      "department": "Marketing",
+      "service": "Queries",
+      "cost_usd": 0.9015
+    },
+    {
+      "date": "2026-11-07",
+      "department": "Engineering",
+      "service": "Compute",
+      "cost_usd": 2.10974
+    },
+    {
+      "date": "2026-11-07",
+      "department": "Engineering",
+      "service": "Storage",
+      "cost_usd": 0.065938
+    },
+    {
+      "date": "2026-11-07",
+      "department": "Engineering",
+      "service": "Queries",
+      "cost_usd": 0.9105
+    },
+    {
+      "date": "2026-11-07",
+      "department": "Analytics",
+      "service": "Compute",
+      "cost_usd": 2.4094
+    },
+    {
+      "date": "2026-11-07",
+      "department": "Analytics",
+      "service": "Storage",
+      "cost_usd": 0.063524
+    },
+    {
+      "date": "2026-11-07",
+      "department": "Analytics",
+      "service": "Queries",
+      "cost_usd": 1.045
+    },
+    {
+      "date": "2026-11-07",
+      "department": "Marketing",
+      "service": "Compute",
+      "cost_usd": 2.40712
+    },
+    {
+      "date": "2026-11-07",
+      "department": "Marketing",
+      "service": "Storage",
+      "cost_usd": 0.08284
+    },
+    {
+      "date": "2026-11-07",
+      "department": "Marketing",
+      "service": "Queries",
+      "cost_usd": 0.799
+    },
+    {
+      "date": "2026-11-08",
+      "department": "Engineering",
+      "service": "Compute",
+      "cost_usd": 2.15413
+    },
+    {
+      "date": "2026-11-08",
+      "department": "Engineering",
+      "service": "Storage",
+      "cost_usd": 0.061699
+    },
+    {
+      "date": "2026-11-08",
+      "department": "Engineering",
+      "service": "Queries",
+      "cost_usd": 0.8435
+    },
+    {
+      "date": "2026-11-08",
+      "department": "Analytics",
+      "service": "Compute",
+      "cost_usd": 2.17617
+    },
+    {
+      "date": "2026-11-08",
+      "department": "Analytics",
+      "service": "Storage",
+      "cost_usd": 0.074318
+    },
+    {
+      "date": "2026-11-08",
+      "department": "Analytics",
+      "service": "Queries",
+      "cost_usd": 0.8555
+    },
+    {
+      "date": "2026-11-08",
+      "department": "Marketing",
+      "service": "Compute",
+      "cost_usd": 2.720945
+    },
+    {
+      "date": "2026-11-08",
+      "department": "Marketing",
+      "service": "Storage",
+      "cost_usd": 0.088672
+    },
+    {
+      "date": "2026-11-08",
+      "department": "Marketing",
+      "service": "Queries",
+      "cost_usd": 0.783
+    },
+    {
+      "date": "2026-11-09",
+      "department": "Engineering",
+      "service": "Compute",
+      "cost_usd": 2.300415
+    },
+    {
+      "date": "2026-11-09",
+      "department": "Engineering",
+      "service": "Storage",
+      "cost_usd": 0.06643
+    },
+    {
+      "date": "2026-11-09",
+      "department": "Engineering",
+      "service": "Queries",
+      "cost_usd": 0.9585
+    },
+    {
+      "date": "2026-11-09",
+      "department": "Analytics",
+      "service": "Compute",
+      "cost_usd": 2.85585
+    },
+    {
+      "date": "2026-11-09",
+      "department": "Analytics",
+      "service": "Storage",
+      "cost_usd": 0.067522
+    },
+    {
+      "date": "2026-11-09",
+      "department": "Analytics",
+      "service": "Queries",
+      "cost_usd": 0.996
+    },
+    {
+      "date": "2026-11-09",
+      "department": "Marketing",
+      "service": "Compute",
+      "cost_usd": 2.208045
+    },
+    {
+      "date": "2026-11-09",
+      "department": "Marketing",
+      "service": "Storage",
+      "cost_usd": 0.061739
+    },
+    {
+      "date": "2026-11-09",
+      "department": "Marketing",
+      "service": "Queries",
+      "cost_usd": 0.995
+    },
+    {
+      "date": "2026-11-10",
+      "department": "Engineering",
+      "service": "Compute",
+      "cost_usd": 2.248145
+    },
+    {
+      "date": "2026-11-10",
+      "department": "Engineering",
+      "service": "Storage",
+      "cost_usd": 0.066551
+    },
+    {
+      "date": "2026-11-10",
+      "department": "Engineering",
+      "service": "Queries",
+      "cost_usd": 0.877
+    },
+    {
+      "date": "2026-11-10",
+      "department": "Analytics",
+      "service": "Compute",
+      "cost_usd": 2.14245
+    },
+    {
+      "date": "2026-11-10",
+      "department": "Analytics",
+      "service": "Storage",
+      "cost_usd": 0.07391
+    },
+    {
+      "date": "2026-11-10",
+      "department": "Analytics",
+      "service": "Queries",
+      "cost_usd": 0.8805
+    },
+    {
+      "date": "2026-11-10",
+      "department": "Marketing",
+      "service": "Compute",
+      "cost_usd": 2.321245
+    },
+    {
+      "date": "2026-11-10",
+      "department": "Marketing",
+      "service": "Storage",
+      "cost_usd": 0.079381
+    },
+    {
+      "date": "2026-11-10",
+      "department": "Marketing",
+      "service": "Queries",
+      "cost_usd": 0.824
+    },
+    {
+      "date": "2026-11-11",
+      "department": "Engineering",
+      "service": "Compute",
+      "cost_usd": 2.011305
+    },
+    {
+      "date": "2026-11-11",
+      "department": "Engineering",
+      "service": "Storage",
+      "cost_usd": 0.063948
+    },
+    {
+      "date": "2026-11-11",
+      "department": "Engineering",
+      "service": "Queries",
+      "cost_usd": 0.7585
+    },
+    {
+      "date": "2026-11-11",
+      "department": "Analytics",
+      "service": "Compute",
+      "cost_usd": 2.420105
+    },
+    {
+      "date": "2026-11-11",
+      "department": "Analytics",
+      "service": "Storage",
+      "cost_usd": 0.072378
+    },
+    {
+      "date": "2026-11-11",
+      "department": "Analytics",
+      "service": "Queries",
+      "cost_usd": 1.011
+    },
+    {
+      "date": "2026-11-11",
+      "department": "Marketing",
+      "service": "Compute",
+      "cost_usd": 2.404725
+    },
+    {
+      "date": "2026-11-11",
+      "department": "Marketing",
+      "service": "Storage",
+      "cost_usd": 0.083051
+    },
+    {
+      "date": "2026-11-11",
+      "department": "Marketing",
+      "service": "Queries",
+      "cost_usd": 1.073
+    },
+    {
+      "date": "2026-11-12",
+      "department": "Engineering",
+      "service": "Compute",
+      "cost_usd": 1.980455
+    },
+    {
+      "date": "2026-11-12",
+      "department": "Engineering",
+      "service": "Storage",
+      "cost_usd": 0.061853
+    },
+    {
+      "date": "2026-11-12",
+      "department": "Engineering",
+      "service": "Queries",
+      "cost_usd": 0.7705
+    },
+    {
+      "date": "2026-11-12",
+      "department": "Analytics",
+      "service": "Compute",
+      "cost_usd": 2.29088
+    },
+    {
+      "date": "2026-11-12",
+      "department": "Analytics",
+      "service": "Storage",
+      "cost_usd": 0.078926
+    },
+    {
+      "date": "2026-11-12",
+      "department": "Analytics",
+      "service": "Queries",
+      "cost_usd": 7.904
+    },
+    {
+      "date": "2026-11-12",
+      "department": "Marketing",
+      "service": "Compute",
+      "cost_usd": 2.257385
+    },
+    {
+      "date": "2026-11-12",
+      "department": "Marketing",
+      "service": "Storage",
+      "cost_usd": 0.090926
+    },
+    {
+      "date": "2026-11-12",
+      "department": "Marketing",
+      "service": "Queries",
+      "cost_usd": 0.721
+    },
+    {
+      "date": "2026-11-13",
+      "department": "Engineering",
+      "service": "Compute",
+      "cost_usd": 2.72225
+    },
+    {
+      "date": "2026-11-13",
+      "department": "Engineering",
+      "service": "Storage",
+      "cost_usd": 0.067776
+    },
+    {
+      "date": "2026-11-13",
+      "department": "Engineering",
+      "service": "Queries",
+      "cost_usd": 1.035
+    },
+    {
+      "date": "2026-11-13",
+      "department": "Analytics",
+      "service": "Compute",
+      "cost_usd": 1.951795
+    },
+    {
+      "date": "2026-11-13",
+      "department": "Analytics",
+      "service": "Storage",
+      "cost_usd": 0.090932
+    },
+    {
+      "date": "2026-11-13",
+      "department": "Analytics",
+      "service": "Queries",
+      "cost_usd": 0.9935
+    },
+    {
+      "date": "2026-11-13",
+      "department": "Marketing",
+      "service": "Compute",
+      "cost_usd": 2.87084
+    },
+    {
+      "date": "2026-11-13",
+      "department": "Marketing",
+      "service": "Storage",
+      "cost_usd": 0.07912
+    },
+    {
+      "date": "2026-11-13",
+      "department": "Marketing",
+      "service": "Queries",
+      "cost_usd": 0.784
+    },
+    {
+      "date": "2026-11-14",
+      "department": "Engineering",
+      "service": "Compute",
+      "cost_usd": 2.851075
+    },
+    {
+      "date": "2026-11-14",
+      "department": "Engineering",
+      "service": "Storage",
+      "cost_usd": 0.074873
+    },
+    {
+      "date": "2026-11-14",
+      "department": "Engineering",
+      "service": "Queries",
+      "cost_usd": 0.75
+    },
+    {
+      "date": "2026-11-14",
+      "department": "Analytics",
+      "service": "Compute",
+      "cost_usd": 2.501185
+    },
+    {
+      "date": "2026-11-14",
+      "department": "Analytics",
+      "service": "Storage",
+      "cost_usd": 0.076581
+    },
+    {
+      "date": "2026-11-14",
+      "department": "Analytics",
+      "service": "Queries",
+      "cost_usd": 0.8905
+    },
+    {
+      "date": "2026-11-14",
+      "department": "Marketing",
+      "service": "Compute",
+      "cost_usd": 2.06834
+    },
+    {
+      "date": "2026-11-14",
+      "department": "Marketing",
+      "service": "Storage",
+      "cost_usd": 0.065075
+    },
+    {
+      "date": "2026-11-14",
+      "department": "Marketing",
+      "service": "Queries",
+      "cost_usd": 0.929
+    }
+  ]
+}
